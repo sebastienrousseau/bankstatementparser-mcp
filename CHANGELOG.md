@@ -25,6 +25,9 @@
 - `make security` and the Security workflow run bandit's full scan
   (`-c pyproject.toml`) with no fallback; a failing scan was hidden by
   a medium-severity-only rerun, and CI ran only that rerun.
+- CI: the Security workflow audits every locked requirements set
+  (runtime, dev, docs, fuzz, build and sbom), not only some of them,
+  so an advisory in the release tooling fails CI too.
 
 ### Fixed
 
