@@ -1,5 +1,26 @@
 # Changelog
 
+## [0.0.38] - 2026-12-06
+
+### Changed
+
+- The shared suite conformance file is split by theme into
+  `tests/test_suite_conformance.py` (versioning, the coverage gate, the
+  Python floor) and `tests/test_suite_conformance_tooling.py` (shipped
+  files, toolchain, CI), each within the 500-line file ceiling and each
+  with its own canonical stamp. Every assertion is unchanged;
+  `_dev_spec` is split into helpers to bring it under the complexity
+  ceilings, and a new check fails if either file goes missing.
+
+### Security
+
+- `requirements/build.in` and the dev group in `pyproject.toml` floor
+  `filelock >= 4.3.0`. `build.txt` locks 4.3.3 (it pinned 4.2.4) and
+  `poetry.lock`, with its `requirements/ci.txt` export, carries 4.3.3
+  (it pinned 4.2.12), so none of the 30 filelock advisories published on
+  2026-12-04 (GHSA-jcf5-mpj4-xfg8 and 29 others, all fixed in 4.3.0) can
+  resolve. Only filelock moved.
+
 ## [0.0.37] - 2026-11-28
 
 ### Added

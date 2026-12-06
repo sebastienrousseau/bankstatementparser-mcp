@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "bankstatementparser-mcp"
-version = "0.0.37"
+version = "0.0.38"
 description = "Model Context Protocol (MCP) server exposing the bankstatementparser bank statement parsing library as agent tools."
 authors = ["Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"]
 license = "Apache-2.0 OR MIT"
@@ -49,11 +49,12 @@ packaging = ">=23"
 hypothesis = ">=6.82,<7"
 build = "^1.6.1"
 # pip-audit pulls filelock (via cachecontrol[filecache]). Every filelock
-# up to 4.2.0 carries advisories and 4.2.1 needs Python 3.11, so pip-audit
-# is installed on 3.11+ only (its CI job runs on 3.12) and the floor keeps
-# any affected filelock from resolving.
+# before 4.3.0 carries advisories (the latest: GHSA-jcf5-mpj4-xfg8 and 29
+# others, published 2026-12-04) and filelock needs Python 3.11, so
+# pip-audit is installed on 3.11+ only (its CI job runs on 3.12) and the
+# floor keeps any affected filelock from resolving.
 pip-audit = { version = "^2.10.1", python = ">=3.11" }
-filelock = { version = ">=4.2.1", python = ">=3.11" }
+filelock = { version = ">=4.3.0", python = ">=3.11" }
 types-jsonschema = "^4.26.0.20261006"
 # Generates completions/ from bankstatementparser_mcp.completion.parser
 # (make completions); CI fails when the committed files are stale.
@@ -88,7 +89,7 @@ build-backend = "poetry.core.masonry.api"
 # repository's formatter rewrite it would make the checksum
 # unsatisfiable everywhere.
 [tool.black]
-extend-exclude = "tests/test_suite_conformance\\.py"
+extend-exclude = "tests/test_suite_conformance.*\\.py"
 line-length = 79
 target-version = ['py310']
 
