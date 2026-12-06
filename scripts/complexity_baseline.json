@@ -11,12 +11,5 @@
   "scripts/verify_versions.py::main": {
     "cognitive": 18,
     "cyclomatic": 17
-  },
-  "tests/test_suite_conformance.py": {
-    "file_lines": 678
-  },
-  "tests/test_suite_conformance.py::_dev_spec": {
-    "cognitive": 23,
-    "cyclomatic": 12
   }
 }
