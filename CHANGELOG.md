@@ -12,7 +12,6 @@
   `_dev_spec` is split into helpers to bring it under the complexity
   ceilings, and a new check fails if either file goes missing.
 
-
 ## [0.0.37] - 2026-11-28
 
 ### Added
