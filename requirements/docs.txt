@@ -1001,9 +1001,9 @@ pathspec==1.1.1 ; (python_full_version < "4.0" and python_full_version >= "3.10"
 platformdirs==4.10.0 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.10" and python_version >= "3.11" \
     --hash=sha256:31e761a6a0ca04faf7353ea759bdba55652be214725111e5aac52dfa29d4bef7 \
     --hash=sha256:fb516cdb12eb0d857d0cd85a7c57cea4d060bee4578d6cf5a14dfdf8cbf8784a
-pycparser==3.0 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.10" and platform_python_implementation != "PyPy" and implementation_name != "PyPy" \
-    --hash=sha256:600f49d217304a5902ac3c37e1281c9fe94e4d0489de643a9504c5cdfdfc6b29 \
-    --hash=sha256:b727414169a36b7d524c1c3e31839a521725078d7b2ff038656844266160a992
+pycparser==3.11 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.10" and platform_python_implementation != "PyPy" and implementation_name != "PyPy" \
+    --hash=sha256:51d5a8ba2be0bbe440b99d2112604c95bbbc3c2748a64260186c541e1729cd80 \
+    --hash=sha256:d875f09c3507d00e1aba0eecc6dcadc1352f30fff09dc6bff2f1c2935e97c2bc
 pydantic==2.14.4 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.10" \
     --hash=sha256:653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc \
     --hash=sha256:7c19f1d46f8accf55a4617a6116e1ade64840870f397b846a2c53fb9019414ba
