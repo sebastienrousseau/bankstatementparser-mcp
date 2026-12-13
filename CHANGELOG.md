@@ -11,6 +11,12 @@
   with its own canonical stamp. Every assertion is unchanged;
   `_dev_spec` is split into helpers to bring it under the complexity
   ceilings, and a new check fails if either file goes missing.
+- Dependencies: `poetry.lock` moves annotated-types 0.8.0,
+  cryptography 51.0.1, lxml 6.2.1, opentelemetry-api 1.46.1,
+  packaging 26.4, pycparser 3.11, python-dateutil 3.0.0 and starlette
+  1.7.0, and the four hashed `requirements/` exports are regenerated
+  from it; `requirements/build.txt` takes dulwich 1.2.22 (floor raised
+  in `build.in`) and `requirements/sbom.txt` takes cyclonedx-bom 9.0.2.
 
 ### Security
 
