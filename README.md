@@ -74,6 +74,10 @@ That installs the `bankstatementparser-mcp` command, `bankstatementparser >= 0.0
 | Source | `git clone https://github.com/sebastienrousseau/bankstatementparser-mcp && cd bankstatementparser-mcp && poetry install` | For development |
 | Docker (GHCR) | `docker pull ghcr.io/sebastienrousseau/bankstatementparser-mcp:latest` | Multi-arch (linux/amd64, linux/arm64); runs `bankstatementparser-mcp` over stdio; pass `--transport streamable-http --host 0.0.0.0` and publish port 8000 for HTTP |
 
+From a checkout, `make man` builds the manual page, and
+`make PREFIX=$HOME/.local install` installs it with a launcher, so that
+`man bankstatementparser-mcp` works without a network.
+
 An isolated virtual environment keeps the server's dependencies apart:
 
 ```sh

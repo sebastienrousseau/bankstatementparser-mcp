@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "bankstatementparser-mcp"
-version = "0.0.38"
+version = "0.0.39"
 description = "Model Context Protocol (MCP) server exposing the bankstatementparser bank statement parsing library as agent tools."
 authors = ["Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"]
 license = "Apache-2.0 OR MIT"
