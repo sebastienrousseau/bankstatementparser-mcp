@@ -1,5 +1,28 @@
 # Changelog
 
+## [0.0.39] - 2026-12-31
+
+### Added
+
+- A manual page, `bankstatementparser-mcp(1)`. `make man` generates it from the
+  parser of the command line, with `scripts/gen_cli_docs.py`; what the
+  parser does not know (exit status, examples) is in
+  `scripts/man_pages.py`. A test compares the page with `--help`, in both
+  directions.
+- `GNUmakefile`: `make install` and `make uninstall` with `PREFIX` and
+  `DESTDIR` for the launcher and its page, as in pain001. `make man-check`,
+  run in CI, installs into an empty folder and fails when a program has
+  no page or `man` gives a warning.
+
+### Changed
+
+- With GNU make, `make install` is now the Unix install. For the Python
+  dependencies, use `make dev` or `poetry install`.
+- Dependency updates folded from Dependabot (#203 to #207): filelock
+  4.7.0, pygments 2.21.1, types-jsonschema 4.26.0.20261230 and
+  codecov-action 7.2.0. docutils leaves the lock file: no package in it
+  asks for docutils.
+
 ## [0.0.38] - 2026-12-06
 
 ### Changed
